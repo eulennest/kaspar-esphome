@@ -1,0 +1,7 @@
+# ESPHome
+.esphome/
+*.bin
+*.elf
+
+# Secrets
+secrets.yaml
